@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Calculater Age</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/font-awesome.min.css">
+<link rel="stylesheet" href="css/calcAge.css">
+</head>
+<body>
+
+<section class="sec-1">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="content-left">
+                    <h1>calculate <br> Your <br> Age</h1>
+                    <button id="btn-calc">Calculate Now<div><i class="fa fa-arrow-right arrow-right " aria-hidden="true"></i></div></button>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="content-right">
+                     <img src="images/Price-model-and-cost.png">
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+</section>
+
+
+
+
+
+ <div id="calc-Modal" class="modal">
+
+    <div class="modal-content">
+
+      <span class="close">✖</span>
+
+      <h2>Calculater Age</h2>
+
+      <input type="date" id="birthDate">
+
+      <button id="calcBtn">Calculate </button>
+        <p id="errorMsg" style="color:red; display:none; font-size:14px;"></p>
+
+      <div id="resultBox" class="result hidden">
+        <h3> Result : </h3>
+
+        <div class="result-grid">
+          <div class="box"><span id="years"></span> Year</div>
+          <div class="box"><span id="monthes"></span> Month</div>
+          <div class="box"><span id="days"></span> Day</div>
+          <div class="box"><span id="hours"></span> Houer</div>
+          <div class="box"><span id="minites"></span> Minites</div>
+          <div class="box"><span id="seconds"></span> Seconed</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="birthday" id="birthday">
+    <div class="c1">
+      <span class=""></span>
+      <h1>It</h1>
+    </div>
+    <div class="c2">
+      <span class=""></span>
+      <h1>Is</h1>
+    </div>
+    <div class="c3">
+      <span class=""></span>
+      <h1>Your</h1>
+    </div>
+
+    <div class="c4">
+      <span class=""></span>
+      <h1>Birthday</h1>
+    </div>
+        <div class="c5">
+      <span class=""></span>
+      <h1>🎂</h1>
+    </div>
+  </div>
+
+
+    <script src="js/jQuery.js"></script>
+    <script src="js/calcAge.js"></script>
+</body>
+</html>
